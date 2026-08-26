@@ -1,0 +1,1 @@
+{"dataset":"ICEWS14","mode":"test","epoch":"-1","variant":"SEMW_c10_dual_rlfix_qaware_monitor","seed":3407,"model_name":"checkpoints/dyhist_icews14_5403.pt","filter_mrr":0.5403415561,"filter_h1":0.4325057864,"filter_h3":0.6001899838,"filter_h10":0.7449464202,"all_filter_mrr":0.5175078511,"all_filter_h1":0.4069325924,"all_filter_h3":0.5786867738,"all_filter_h10":0.7330755889}

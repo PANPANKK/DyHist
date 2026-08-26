@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+
+COMMON_ARGS=(
+  --train-history-len 10
+  --test-history-len 10
+  --dilate-len 1
+  --n-layers 2
+  --n-hidden 200
+  --n-bases 100
+  --self-loop
+  --layer-norm
+  --encoder uvrgcn
+  --decoder convtranse
+  --entity-prediction
+  --add-static-graph
+  --pre-type all
+  --opt-target filter
+  --inv-loss-weight 1.0
+  --temperature 0.03
+  --weight 0.5
+  --pre-weight 0.95
+  --angle 10
+  --discount 1
+)
+
+METHOD_ARGS=(
+  --use-fast-slow-disent
+  --fast-window 2
+  --fast-branch-mode short-long-delta
+  --fast-ema-alpha 0.7
+  --fast-residual-scale 0.25
+  --hhg-mode local-hyper-res
+  --hhg-weight 0.15
+  --hhg-scale-mode relation
+  --rhs-mode gate
+  --history-mask-mode dynamic-frequency
+  --history-mask-alpha 0.11
+  --history-mask-decay 0.15
+  --history-mask-apply logit
+  --history-alpha-mode relation
+  --history-dynamic-window 3
+  --history-dynamic-trend-weight 0.6
+  --history-rel-validity-scale 0.5
+  --history-prior-power 1.0
+  --relation-state-mode time-gate
+  --local-history-mode dual-window
+  --local-recent-window 3
+  --local-medium-window 3
+  --local-window-candidate-span 10
+  --local-window-policy-mode semantic-rl-query
+  --local-window-policy-weight 0.01
+  --local-window-policy-temp 0.7
+  --local-window-adv-mode ema
+  --local-window-role-diversity-weight 0.02
+  --local-window-lag-reward-weight 0.01
+  --local-window-entropy-weight 0.02
+  --local-window-reward-mode hybrid
+  --local-window-margin-reward-weight 1.0
+  --local-window-nll-reward-weight 0.5
+  --local-window-fusion-mode gate
+  --local-validity-scale 4.0
+  --local-recent-residual-scale 0.5
+  --query-time-emb
+  --query-time-mode bias
+  --query-interact-mode concat
+  --dual-rate-mode full
+  --source-mode decoder-fixed
+  --decoder-head-mode fixed
+  --decoder-bank-mode local-only
+  --decoder-residual-scale 0.25
+  --global-mode none
+  --use-sparse-snapshot-gate
+  --snapshot-gate-mode soft
+  --snapshot-gate-temp 0.9
+  --snapshot-topk 3
+  --snapshot-sparse-weight 0.005
+)
